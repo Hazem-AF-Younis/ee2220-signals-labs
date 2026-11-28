@@ -1,3 +1,5 @@
+> **Moved:** this course now lives in [uw-platteville-ee-coursework](https://github.com/Hazem-AF-Younis/uw-platteville-ee-coursework/tree/main/signals/ee2220-signals-and-systems), with my other UW–Platteville coursework. This repository is archived.
+
 # Signals and systems labs (EE 2220, UW–Platteville, Fall 2016)
 
 My MATLAB lab reports from EE 2220 Signals and Systems at the University of Wisconsin–Platteville. Each report includes the MATLAB code and the resulting plots.
